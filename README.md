@@ -1,0 +1,1 @@
+# Baxtbek_proj
